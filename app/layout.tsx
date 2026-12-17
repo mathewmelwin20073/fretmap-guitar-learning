@@ -32,6 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Link href="/practice">Practice</Link>
           <Link href="/chords">Chords</Link>
           <Link href="/progress">Progress</Link>
+          <Link href="/health">Health</Link>
         </nav>
         <main className="flex flex-1 flex-col">{children}</main>
       </body>
